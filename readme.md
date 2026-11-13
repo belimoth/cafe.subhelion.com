@@ -6,20 +6,20 @@
 
 # Development
 
-with system (zach)
+with user (zach)
 
 ```sh
-edit  cafe.subhelion.com
+edit cafe.subhelion.com
 ```
 
-with system
+with user
 
 ```sh
-code-clone subhelion/cafe.subhelion.com
-code-edit  subhelion/cafe.subhelion.com
+code_pull subhelion/cafe.subhelion.com
+code_edit subhelion/cafe.subhelion.com
 ```
 
-without system
+without user
 
 ```sh
 git clone git@github.com:subhelion/cafe.subhelion.com.git

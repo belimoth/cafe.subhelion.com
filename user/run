@@ -1,0 +1,11 @@
+#!/bin/bash
+
+# cd /a/code
+# echo "http://localhost:8000"
+# python -m http.server
+# python -m httpmdhtml.server
+
+mkdir --parents /a/null/run
+echo "http://localhost:5000"
+activate
+flask --app /a/code/app run --debug

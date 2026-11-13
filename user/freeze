@@ -1,0 +1,5 @@
+#!/bin/bash
+
+source /a/user/source/activate
+python --version > /a/user/python/runtime.txt
+pip freeze       > /a/user/python/requirements.txt

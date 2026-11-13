@@ -1,19 +1,10 @@
 #!/bin/bash
 
 set -o errexit
-
-MSYS_NO_PATHCONV=1 subst /d a: | true && subst a: .
-
-history -c
-export HISTFILE=/a/null/.bash_history
-
-export PATH=/a/user:$PATH
-[[ -z $USER ]] || export PATH=/a/user/profile/$USER:$PATH
-
-# git fetch && git-check && git merge --ff-only && git push || true
-
 set -o allexport
+set -o xtrace
 
-source /a/user/source/init
+use a
+use python
 
 code /a --reuse-window

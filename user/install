@@ -1,0 +1,9 @@
+#!/bin/bash
+
+use os
+use python
+
+python -m venv /a/null/venv
+activate
+python -m pip install --upgrade pip
+pip install --requirement /a/user/python/requirements.txt
