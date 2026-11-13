@@ -2,7 +2,6 @@
 
 set -o errexit
 set -o allexport
-set -o xtrace
 
 use a
 use python
