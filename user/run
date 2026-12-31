@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/env bash
 
 # cd /a/code
 # echo "http://localhost:8000"

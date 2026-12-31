@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/env bash
 
 rm --recursive --force /a/null/build
 mkdir --parents        /a/null/build

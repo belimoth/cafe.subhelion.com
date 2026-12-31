@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/env bash
 
 source /a/user/source/activate
 python --version > /a/user/python/runtime.txt
