@@ -1,6 +1,6 @@
 #!/bin/bash
 
-/a/user/build
+cd /a/user/build
 
 set -o noglob
 
